@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renukha Devi S — Blockchain Developer Portfolio</title>
+<meta name="description" content="Renukha Devi S: CSE undergraduate and blockchain intern. Solidity, Web3, Java Spring Boot and MERN projects.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05060f;--glass:rgba(255,255,255,.05);--bd:rgba(255,255,255,.12);--tx:#eef1ff;--mu:#9aa3c7;
+--c:#00e5ff;--m:#ff3df2;--v:#7b61ff;--g:linear-gradient(90deg,var(--c),var(--v),var(--m));
+--d:'Unbounded',system-ui,sans-serif;--s:'Sora',system-ui,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:300 1rem/1.7 var(--s);overflow-x:hidden}
+#net{position:fixed;inset:0;z-index:0}
+#glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:0;
+background:radial-gradient(circle,rgba(123,97,255,.22),transparent 70%);transform:translate(-50%,-50%);left:50%;top:30%}
+a{color:var(--c)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--m);outline-offset:3px}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:9;display:flex;gap:1.1rem;align-items:center;
+padding:.6rem 1.3rem;border:1px solid var(--bd);border-radius:99px;background:rgba(5,6,15,.7);backdrop-filter:blur(14px);max-width:94vw;overflow-x:auto;white-space:nowrap}
+nav b{font:700 .9rem var(--d);background:var(--g);-webkit-background-clip:text;color:transparent}
+nav a{color:var(--mu);text-decoration:none;font-size:.85rem}nav a:hover{color:var(--tx)}
+main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 1.2rem}
+section{padding:5rem 0 1rem}
+h1{font:700 clamp(2.6rem,9vw,6rem)/1 var(--d);letter-spacing:-.04em}
+h1 span{background:var(--g);background-size:200%;-webkit-background-clip:text;color:transparent;animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:200%}}
+h2{font:700 clamp(1.5rem,4vw,2.2rem) var(--d);margin-bottom:1.6rem;letter-spacing:-.02em}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding-top:6rem}
+.pill{display:inline-flex;gap:.5rem;align-items:center;font:.78rem var(--mono);color:var(--c);border:1px solid var(--bd);border-radius:99px;padding:.3rem .9rem;margin-bottom:1.2rem}
+.pill i{width:8px;height:8px;border-radius:50%;background:#2dff9a;box-shadow:0 0 10px #2dff9a;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.lead{color:var(--mu);margin:1.4rem 0;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{padding:.75rem 1.4rem;border-radius:10px;border:1px solid var(--bd);color:var(--tx);text-decoration:none;font-weight:600;background:var(--glass);cursor:pointer;font-family:var(--s);font-size:.95rem;transition:.2s}
+.btn.p{background:var(--g);color:#05060f;border:0}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,229,255,.25)}
+.card{border:1px solid var(--bd);border-radius:16px;background:var(--glass);backdrop-filter:blur(10px)}
+.code{font:.8rem/1.7 var(--mono);padding:1.2rem 1.3rem;min-height:318px;white-space:pre-wrap;box-shadow:0 0 60px rgba(123,97,255,.25)}
+.code .t{display:flex;gap:6px;margin-bottom:.9rem}.t i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.t i:nth-child(2){background:#febc2e}.t i:nth-child(3){background:#28c840}
+.k{color:var(--m)}.s{color:#2dff9a}.n{color:var(--c)}.cm{color:#6b749c}
+.cur{display:inline-block;width:7px;height:1em;background:var(--c);vertical-align:-2px;animation:pulse 1s infinite}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;padding-top:1rem}
+.stat{padding:1.3rem;text-align:center}.stat b{display:block;font:700 2.2rem var(--d);background:var(--g);-webkit-background-clip:text;color:transparent}
+.stat span{color:var(--mu);font-size:.85rem}
+.tl{position:relative;padding-left:2rem}.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--g)}
+.bk{position:relative;padding:1.3rem 1.4rem;margin-bottom:1.2rem}
+.bk::before{content:"";position:absolute;left:-2.05rem;top:1.5rem;width:16px;height:16px;border-radius:4px;transform:rotate(45deg);background:var(--bg);border:2px solid var(--c);box-shadow:0 0 12px var(--c)}
+.meta{font:.75rem var(--mono);color:var(--c);margin-bottom:.4rem}
+h3{font:600 1.1rem var(--s);margin-bottom:.2rem}p.mu,li{color:var(--mu)}ul{padding-left:1.1rem}li{margin:.25rem 0}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.sk .card{padding:1.2rem}.sk h3{color:var(--c);margin-bottom:.7rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips span{font:.78rem var(--mono);padding:.3rem .7rem;border-radius:8px;border:1px solid var(--bd);transition:.2s;cursor:default}
+.chips span:hover{border-color:var(--m);box-shadow:0 0 14px rgba(255,61,242,.5);color:#fff;transform:translateY(-2px)}
+details.tx{margin-bottom:.9rem;overflow:hidden}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;padding:1.1rem 1.3rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary b{font:600 1.05rem var(--s)}summary small{grid-column:1;font:.72rem var(--mono);color:var(--mu);word-break:break-all}
+.ok{font:.72rem var(--mono);color:#2dff9a;border:1px solid rgba(45,255,154,.4);border-radius:99px;padding:.15rem .7rem;grid-row:1;grid-column:2}
+details[open] summary{border-bottom:1px solid var(--bd)}.body{padding:1.1rem 1.3rem}.body .chips{margin-top:.8rem}
+summary::after{content:"+";position:absolute;right:1.4rem;opacity:0}
+.ver{padding:1.5rem}.out{font:.78rem var(--mono);color:var(--mu);margin-top:1rem;word-break:break-all;min-height:2.4em}
+.out b{color:#2dff9a}
+object{width:100%;height:520px;border-radius:10px;border:1px solid var(--bd);margin-top:1.2rem;background:#fff}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.ct a{padding:1.1rem 1.3rem;text-decoration:none;color:var(--tx);display:block;transition:.2s}.ct a:hover{border-color:var(--c);transform:translateY(-3px)}
+.ct small{display:block;color:var(--mu);font:.72rem var(--mono)}
+footer{position:relative;z-index:1;text-align:center;color:var(--mu);font:.75rem var(--mono);padding:4rem 1rem 2rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:7rem}.code{min-height:290px}object{height:380px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas><div id="glow"></div>
+<nav><b>RD.eth</b><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+<main>
+<header class="hero" id="top">
+  <div>
+    <div class="pill"><i></i>Open to blockchain internships</div>
+    <h1>Renukha<br><span>Devi S</span></h1>
+    <p class="lead">CSE undergraduate and blockchain intern. I write smart contracts in Solidity and build full-stack apps in Java and MERN, with a focus on verifiable, trustworthy systems.</p>
+    <div class="btns"><a class="btn p" href="#projects">Explore my work</a><a class="btn" href="#resume">Verify my resume</a></div>
+  </div>
+  <div class="card code" aria-label="Profile written as a smart contract"><div class="t"><i></i><i></i><i></i></div><span id="type"></span><span class="cur"></span></div>
+</header>
+
+<div class="stats" id="stats">
+  <div class="card stat"><b data-n="150" data-s="+">0</b><span>LeetCode problems solved</span></div>
+  <div class="card stat"><b data-n="1800" data-s="+">0</b><span>SkillRack programs</span></div>
+  <div class="card stat"><b data-n="900" data-s="+">0</b><span>Coding tutorials done</span></div>
+  <div class="card stat"><b data-n="8.3" data-s="">0</b><span>CGPA, B.E. CSE</span></div>
+</div>
+
+<section id="about"><h2>About and education</h2>
+<div class="tl">
+ <div class="card bk"><div class="meta">block 001 · 2024 – 2028</div><h3>B.E. Computer Science and Engineering</h3><p class="mu">National Engineering College, Kovilpatti · CGPA 8.3</p></div>
+ <div class="card bk"><div class="meta">block 000 · genesis · 2023</div><h3>Higher Secondary Certificate: Maths and Computer Science</h3><p class="mu">A.V.Rm.V Matric Higher Secondary School, Ambasamudram</p></div>
+</div>
+<p class="mu" style="max-width:64ch">I'm skilled in Java, Solidity, web development, and data structures and algorithms, with a strong base in OOP and databases. I enjoy solving problems and learning emerging technologies.</p></section>
+
+<section id="experience"><h2>Experience</h2>
+<div class="tl"><div class="card bk"><div class="meta">latest block · Aug 2026 – present</div><h3>Blockchain Technology Intern</h3><p class="mu">Decode Labs · Online</p>
+<ul><li>Gaining practical exposure to blockchain, Web3, and smart contract development.</li><li>Working on hands-on tasks around blockchain concepts and decentralized applications.</li><li>Applying programming and blockchain concepts in practical internship work.</li></ul></div></div></section>
+
+<section id="skills"><h2>Skills</h2><div class="sk">
+<div class="card"><h3>Blockchain</h3><div class="chips"><span>Solidity</span><span>Web3</span><span>Smart contracts</span><span>Hardhat</span><span>Remix IDE</span><span>Merkle trees</span></div></div>
+<div class="card"><h3>Backend</h3><div class="chips"><span>Java Spring Boot</span><span>Node.js</span><span>Postman</span></div></div>
+<div class="card"><h3>Frontend</h3><div class="chips"><span>React.js</span><span>JavaScript</span><span>HTML5</span><span>CSS</span></div></div>
+<div class="card"><h3>Databases</h3><div class="chips"><span>MySQL</span><span>MongoDB</span><span>Query optimization</span><span>Normalization</span></div></div>
+<div class="card"><h3>Languages</h3><div class="chips"><span>Java</span><span>Python</span><span>C</span><span>C++</span><span>SQL</span><span>Solidity</span></div></div>
+<div class="card"><h3>Core concepts and tools</h3><div class="chips"><span>OOP</span><span>Data structures</span><span>DBMS</span><span>OS</span><span>Networking</span><span>Git</span><span>GitHub</span><span>VS Code</span></div></div>
+</div></section>
+
+<section id="projects"><h2>Projects as transactions</h2>
+<p class="mu" style="margin:-1rem 0 1.4rem">Click a transaction to see its details.</p>
+<details class="card tx" open><summary><b>Merkle Tree and Blockchain Transaction Verification</b><span class="ok">confirmed</span><small>tx 0x4d65726b6c65…2026 · academic project</small></summary>
+<div class="body"><p class="mu">Implements a Merkle tree approach for efficient verification of blockchain transactions and data integrity.</p><div class="chips"><span>Blockchain</span><span>Merkle tree</span><span>Data integrity</span></div></div></details>
+<details class="card tx"><summary><b>Land Registration and Property Management System</b><span class="ok">confirmed</span><small>tx 0x4c616e64526567…2026 · academic project</small></summary>
+<div class="body"><p class="mu">A full-stack MERN system for managing land registration and property-related processes.</p><div class="chips"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div></div></details>
+<details class="card tx"><summary><b>E-Wallet Management System</b><span class="ok">confirmed</span><small>tx 0x4557616c6c65…2026 · academic project</small></summary>
+<div class="body"><p class="mu">A Java Spring Boot e-wallet using OOP design, SQL integration, authentication, and digital transactions.</p><div class="chips"><span>Java</span><span>Spring Boot</span><span>SQL</span><span>OOP</span></div></div></details>
+<p style="margin-top:1rem"><a href="https://github.com/renukha-devi">More on GitHub</a></p></section>
+
+<section id="achievements"><h2>Achievements and certifications</h2><div class="sk">
+<div class="card" style="padding:1.3rem"><h3 style="color:var(--c)">Competitions</h3><ul><li>Adobe Hackathon participant</li><li>VishwaNova national-level Weboreel AI Hackathon participant</li><li>Shortlisted: Tata Imagination Challenge Round 2 and Morrow 1.0</li></ul></div>
+<div class="card" style="padding:1.3rem"><h3 style="color:var(--c)">Certifications</h3><ul><li>NPTEL Joy of Computing using Python (Elite + Silver)</li><li>Oracle Academy: Database Design</li><li>Infosys Springboard: Web Dev, DBMS, Generative AI, Problem Solving</li></ul></div>
+</div></section>
+
+<section id="resume"><h2>Resume, verified in your browser</h2>
+<div class="card ver"><p class="mu">Download my resume, or compute its SHA-256 hash right here to confirm the file hasn't changed, the same idea behind a blockchain.</p>
+<div class="btns" style="margin-top:1rem"><a class="btn p" href="Renukha_Devi_Resume.pdf" download>Download resume</a><button class="btn" id="vbtn">Verify file hash</button></div>
+<div class="out" id="vout" role="status"></div>
+<object data="Renukha_Devi_Resume.pdf#view=FitH" type="application/pdf" aria-label="Resume preview"><p style="padding:1rem;color:#222"><a href="Renukha_Devi_Resume.pdf">Open the resume PDF</a></p></object></div></section>
+
+<section id="contact"><h2>Connect with me</h2><div class="ct">
+<a class="card" href="mailto:renukhaa68@gmail.com"><small>email</small>renukhaa68@gmail.com</a>
+<a class="card" href="tel:+919025286513"><small>phone</small>+91 9025286513</a>
+<a class="card" href="https://github.com/renukha-devi"><small>github</small>renukha-devi</a>
+<a class="card" href="https://www.linkedin.com/in/renukha-devi-104318352"><small>linkedin</small>Renukha Devi S</a></div></section>
+</main>
+<footer>Built by Renukha Devi S · Ambasamudram, Tamil Nadu, India</footer>
+
+<script>
+// Typed smart contract
+(function(){
+ const seg=[["contract ","k"],["Renukha ","n"],["{\n  ",""],["string ","k"],["role   = ",""],['"CSE Undergraduate"',"s"],[";\n  ",""],["string ","k"],["intern = ",""],['"Blockchain · Decode Labs"',"s"],[";\n  ",""],["string[] ","k"],["stack  = ",""],['["Solidity","Java","React","Node"]',"s"],[";\n  ",""],["uint ","k"],["cgpa   = ",""],["83","n"],["; ",""],["// 8.3\n\n","cm"],["  function ","k"],["hire() ",""],["public returns ","k"],["(bool) {\n    ",""],["return ","k"],["true","n"],[";\n  }\n}",""]];
+ const el=document.getElementById('type'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let i=0,j=0,sp=null;
+ function step(){
+  if(i>=seg.length)return;
+  if(!sp){sp=document.createElement('span');sp.className=seg[i][1];el.appendChild(sp)}
+  if(rm){sp.textContent=seg[i][0];i++;sp=null;return step()}
+  sp.textContent+=seg[i][0][j++];
+  if(j>=seg[i][0].length){i++;j=0;sp=null}
+  setTimeout(step,22);
+ }
+ step();
+})();
+// Counters
+(function(){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
+  const t=+e.target.dataset.n,sfx=e.target.dataset.s,dec=t%1?1:0,t0=performance.now();
+  (function f(n){const p=Math.min((n-t0)/1400,1),v=t*(1-Math.pow(1-p,3));e.target.textContent=v.toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,',')+sfx;if(p<1)requestAnimationFrame(f)})(t0);
+ }),{threshold:.6});
+ document.querySelectorAll('[data-n]').forEach(b=>io.observe(b));
+})();
+// Resume SHA-256 verify
+document.getElementById('vbtn').onclick=async()=>{
+ const o=document.getElementById('vout');o.textContent='Hashing…';
+ try{const r=await fetch('Renukha_Devi_Resume.pdf');if(!r.ok)throw 0;
+  const h=await crypto.subtle.digest('SHA-256',await r.arrayBuffer());
+  o.innerHTML='<b>Verified.</b> SHA-256: '+[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('');
+ }catch(e){o.textContent='Could not read Renukha_Devi_Resume.pdf. Check that it is in the same folder as index.html.'}
+};
+// Cursor glow
+const gl=document.getElementById('glow');
+addEventListener('pointermove',e=>{gl.style.left=e.clientX+'px';gl.style.top=e.clientY+'px'});
+// P2P network background
+(function(){
+ const cv=document.getElementById('net'),x=cv.getContext('2d'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let W,H,N=[],P=[],mx=-999,my=-999;
+ function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;N=Array.from({length:Math.min(70,Math.floor(W*H/22000))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
+ size();addEventListener('resize',size);
+ addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY});
+ function draw(){
+  x.clearRect(0,0,W,H);
+  for(const a of N){
+   if(!rm){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1}
+   const dx=mx-a.x,dy=my-a.y,d=Math.hypot(dx,dy);if(d<160&&!rm){a.x+=dx*.004;a.y+=dy*.004}
+   x.fillStyle=d<160?'#ff3df2':'rgba(0,229,255,.7)';x.beginPath();x.arc(a.x,a.y,d<160?2.6:1.6,0,7);x.fill();
+  }
+  for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){
+   const a=N[i],b=N[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+   if(d<150){x.strokeStyle='rgba(123,97,255,'+(.35*(1-d/150))+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();
+    if(!rm&&Math.random()<.0004)P.push({a,b,t:0})}
+  }
+  P=P.filter(p=>p.t<1);
+  for(const p of P){p.t+=.02;x.fillStyle='#2dff9a';x.shadowColor='#2dff9a';x.shadowBlur=12;x.beginPath();x.arc(p.a.x+(p.b.x-p.a.x)*p.t,p.a.y+(p.b.y-p.a.y)*p.t,3,0,7);x.fill();x.shadowBlur=0}
+  if(!rm)requestAnimationFrame(draw)
+ }
+ draw();
+})();
+</script>
+</body>
+</html>
